@@ -1,0 +1,42 @@
+{
+	"intro": {
+		"start": "const Azzam = ( name, passion ) =>",
+		"end": "Hello, my name is",
+		"speed": 60,
+		"deletionSpeed": 80,
+		"wrapper": "h2",
+		"startDelay": 1000,
+		"deleteDelay": 3000,
+		"restartDelay": 12000
+	},
+
+	"header": {
+		"name": "Azzam Makki.",
+		"usp": "I design and build impactful solutions."
+	},
+
+	"paragraph": "I am a versatile software developer and educator—constantly evolving through lifelong learning, driven by a passion for creating meaningful digital experiences and empowering others to succeed.",
+
+	"buttons": {
+		"first": {
+			"title": "Contact Me",
+			"url": "",
+			"leaveSite": false
+		},
+		"second": {
+			"title": "LinkedIn",
+			"url": "",
+			"leaveSite": "true"
+		},
+		"third": {
+			"title": "Udemy",
+			"url": "",
+			"leaveSite": "true"
+		},
+		"fourth": {
+			"title": "Book FREE Meeting",
+			"url": "",
+			"leaveSite": "true"
+		}
+	}
+}

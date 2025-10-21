@@ -1,0 +1,70 @@
+@import '../../scss/mixins';
+
+
+.cardsContainer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+	background-color: var(--background-dim);
+}
+
+.courseCard {
+	display: flex;
+	background-color: var(--background-dim2);
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+	border-radius: 8px;
+	overflow: hidden;
+	max-width: 800px;
+	width: 100%;
+}
+
+.courseInfo {
+	flex: 1;
+	padding: 20px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+
+	h3 {
+		text-align: center;
+		font-size: 1.65rem;
+		line-height: 1.2;
+	}
+
+	button {
+		text-align: center;
+	}
+}
+
+
+.courseImage {
+	flex: 1;
+}
+
+.courseImage img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.description {
+	p {
+		font-size: 1.25rem;
+		line-height: 1.2;
+
+		strong {
+			color: var(--primary-bright);
+		}
+	}
+}
+
+@media (max-width: 768px) {
+	.courseCard {
+		flex-direction: column;
+	}
+
+	.courseImage img {
+		height: 200px;
+	}
+}

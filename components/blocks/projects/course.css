@@ -1,0 +1,71 @@
+.course-project {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px 0;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Left Content Section */
+.content-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.project-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.repo-info {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.project-description {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+.project-badges {
+    margin-top: 10px;
+}
+
+.project-icon {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #0070f3;
+    cursor: pointer;
+}
+
+/* Right Image Section */
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-section img {
+    max-width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}

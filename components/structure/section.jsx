@@ -1,0 +1,23 @@
+// Section structure scss
+import sections from '../../styles/structure/section.module.scss';
+
+/**
+ * Structural Component
+ * 
+ * Section / Container / Componenents / Blocks / Utils
+ * ¯¯¯¯¯¯¯¯         
+ * @param {string}	classProp template literals of classes for contain
+ * @param {jsx} 	children children elements
+ * @param {string}	id id of the section
+ * @returns {jsx}	<Section />
+ */
+export default function Section({ classProp, children, id }) {
+
+	const _class = classProp ? classProp : '';
+
+	return (
+		<div className={`${sections.default} ${_class}`} id={id}>
+			{children}
+		</div>
+	);
+}

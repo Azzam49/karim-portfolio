@@ -1,0 +1,22 @@
+[
+	{
+		"url": "about-me",
+		"title": "About Me"
+	},
+	{
+		"url": "teaching",
+		"title": "Teaching"
+	},
+	{
+		"url": "my-courses",
+		"title": "Courses"
+	},
+	{
+		"url": "career",
+		"title": "Career"
+	},
+	{
+		"url": "technical",
+		"title": "Technical"
+	}
+]

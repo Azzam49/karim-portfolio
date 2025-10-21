@@ -1,0 +1,43 @@
+{
+	"acknowledgments": [
+		{
+			"person": "Karim Makki - Mobile Developer",
+			"link": "https://www.linkedin.com/in/karim-makki-ba129a206/",
+			"note": "Suggested Mobile App Developer."
+		},
+		{
+			"person": "Ahmad Makki - Full Stack Developer",
+			"link": "https://www.linkedin.com/in/ahmed-makki-310231285/",
+			"note": "Suggested Full Stack Developer."
+		}
+	],
+
+	"links": [
+		{
+			"person": "Udemy",
+			"link": "https://www.udemy.com/user/azzam-hafiz/",
+			"note": "Checkout my udemy courses."
+		},
+		{
+			"person": "Hsoub Academy",
+			"link": "https://academy.hsoub.com/profile/2557523-%D8%B9%D8%B2%D8%A7%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D8%B8/",
+			"note": "My Hsoub Academy profile."
+		},
+		{
+			"person": "TeacherOn",
+			"link": "https://www.teacheron.com/tutor/9lLF",
+			"note": "My TeacherOn profile."
+		}
+	],
+
+	"social": [
+		{
+			"url": "https://www.linkedin.com/in/azzam-makki-78ab501a2/",
+			"icon": "linkedin"
+		},
+		{
+			"url": "https://github.com/Azzam49",
+			"icon": "github"
+		}
+	]
+}

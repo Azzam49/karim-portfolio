@@ -1,0 +1,23 @@
+[
+	{
+		"project": "Django 5 Course",
+		"url": "https://github.com/atlamors/portfolio",
+		"repo": "Public",
+		"descriptionTitle": "Django 5 - Build a Complete Website from Scratch to Deployo",
+		"description": "On 2024 Learn Django 5 by building Real World Project from Scratch to Deployment with a Bootstrap 5 Template.",
+		"imageOptions": [
+			{ "key": "size", 		"value": "large" }
+		],
+		"images": [
+			{ "key": "portfolio", "w": "556",  "url": "/img/django-course.png" }
+		],
+		"stack": [
+			{ "key": "django", 		"name": "Django", 		"type": "devicon" },
+			{ "key": "postgresdb", 	"name": "PostgresDB", 	"type": "devicon" },
+			{ "key": "javascript", 	"name": "JavaScript", 	"type": "devicon" },
+			{ "key": "html5",		"name": "HTML5", 		"type": "devicon" },
+			{ "key": "css3",		"name": "CSS3", 		"type": "devicon" },
+			{ "key": "git",			"name": "Git(Hub)", 	"type": "devicon" }
+		]
+	}
+]
