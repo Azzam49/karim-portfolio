@@ -1,43 +1,39 @@
 {
 	"acknowledgments": [
 		{
-			"person": "Karim Makki - Mobile Developer",
-			"link": "https://www.linkedin.com/in/karim-makki-ba129a206/",
-			"note": "Suggested Mobile App Developer."
+			"person": "MIT Emerging Talent",
+			"link": "https://drive.google.com/file/d/1Yo__Amsj-_yhPP89a1vNbyu353mGRV6a/view?usp=sharing",
+			"note": "Certificate in Computer and Data Science (2024/25)."
 		},
 		{
-			"person": "Ahmad Makki - Full Stack Developer",
-			"link": "https://www.linkedin.com/in/ahmed-makki-310231285/",
-			"note": "Suggested Full Stack Developer."
+			"person": "MITx 6.00.1x & 6.00.2x",
+			"link": "https://www.edx.org/learn/computer-science/massachusetts-institute-of-technology-introduction-to-computer-science-and-programming-using-python",
+			"note": "Completed Python and Computational Thinking courses."
 		}
 	],
 
 	"links": [
 		{
-			"person": "Udemy",
-			"link": "https://www.udemy.com/user/azzam-hafiz/",
-			"note": "Checkout my udemy courses."
+			"person": "LinkedIn",
+			"link": "https://www.linkedin.com/in/karim-makki-ba129a206/",
+			"note": "Connect with me."
 		},
 		{
-			"person": "Hsoub Academy",
-			"link": "https://academy.hsoub.com/profile/2557523-%D8%B9%D8%B2%D8%A7%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D8%B8/",
-			"note": "My Hsoub Academy profile."
+			"person": "MITx 6.00.1x Certificate",
+			"link": "https://courses.edx.org/certificates/f4a352f64bd449b5a2f3848218d01daa",
+			"note": "Introduction to CS and Python."
 		},
 		{
-			"person": "TeacherOn",
-			"link": "https://www.teacheron.com/tutor/9lLF",
-			"note": "My TeacherOn profile."
+			"person": "MITx 6.00.2x Certificate",
+			"link": "https://courses.edx.org/certificates/0d8dc73f56444620ab426f54ee062d11",
+			"note": "Computational Thinking and Data Science."
 		}
 	],
 
 	"social": [
 		{
-			"url": "https://www.linkedin.com/in/azzam-makki-78ab501a2/",
+			"url": "https://www.linkedin.com/in/karim-makki-ba129a206/",
 			"icon": "linkedin"
-		},
-		{
-			"url": "https://github.com/Azzam49",
-			"icon": "github"
 		}
 	]
 }

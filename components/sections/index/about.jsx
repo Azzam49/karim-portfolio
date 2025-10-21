@@ -31,29 +31,29 @@ export default function About() {
 					elementName="about-me"
 					title="About Me"
 					preTitle="Synopsis"
-					subTitle="With expertise in full-stack development, systems design, teaching, and mentoring, I bring a diverse and versatile skill set to the table."
+					subTitle="Mobile Developer (Flutter) and aspiring Data Analyst. Selected for MIT Emerging Talent (2024/25), I build cross‑platform apps and explore data science to deliver helpful, human‑centered products."
 				/>
 				<section className={about.content}>
 					<div className={about.image}>
-						<img src="/img/azzam.jpg" alt="Azzam Makki photo"/>
+						<img src="/img/karim.jpeg" alt="Karim Makki photo"/>
 						{/* <Image src="/img/family-photo.jpg" width={600} height={800}/> */}
 					</div>
 					<div className={about.copy} >
 						<CopyBlock 
-							title="Soft Skills That Drive Success"
+							title="What I bring"
 							containerClass={about.container}
 							iconClass={about.icon}
 							icon={[ 'fat', 'ear-listen' ]}
-							copy="Alongside my technical expertise in software development and coding instruction, I excel in leadership, time management, and multitasking—skills honed through balancing a full-time developer role, teaching coding to students, and mentoring 20,000+ learners on Udemy. Outside of work, I enjoy exploring new technologies and solving real-world problems. I bring passion and value to every project I take on."
+							copy="I led the end‑to‑end development of Lenzo’s shopping app in Flutter, integrating WooCommerce as the backend. I was selected (top 3%) for MIT Emerging Talent 2024/25, where I focused on Python, data analysis, and NLP projects. I value clear communication, ownership, and learning fast."
 						/>
 						<BadgesBlock 
-							title="Reasearch and planning" 
+							title="Focus areas" 
 							containerClass={about.container}
 							list={methods} 
 							fullContainer="fullContainer"
 							block="methods" 
 							icon="fingerprint"
-							copy="One of my favorite aspects of creating is planning the architecture of a project. From Design Systems to Brand Strategy—I enjoy working with the many touch points of user experience."
+							copy="Shipping reliable mobile apps, integrating APIs that matter, and using data to personalize experiences."
 							//invertedColor="invertedColor"
 							headerIcon={`${about.icon}`}
 						/>
@@ -65,10 +65,9 @@ export default function About() {
 }
 
 const methods 	= [
-	{ key: 'planet-moon', 		name: 'User Research', 		type: 'fad' },
-	{ key: 'qrcode', 			name: 'Digital Strategy', 	type: 'fad' },
-	{ key: 'window', 			name: 'Design Systems', 	type: 'fad' },
-	{ key: 'cubes', 			name: 'Product Strategy', 	type: 'far' },
-	{ key: 'layer-plus', 		name: 'Brand Strategy', 	type: 'fad' },
-	{ key: 'solar-system', 		name: 'Operations', 		type: 'fad' },
+	{ key: 'mobile', 			name: 'Flutter Apps', 		type: 'fas' },
+	{ key: 'server', 			name: 'API Integration', 	type: 'fas' },
+	{ key: 'chart-line', 		name: 'Data Analysis', 		type: 'fas' },
+	{ key: 'user-check', 		name: 'UX Thinking', 		type: 'fas' },
+	{ key: 'repeat', 			name: 'Iterative Delivery', 	type: 'fas' },
 ]

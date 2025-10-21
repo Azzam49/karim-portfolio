@@ -1,6 +1,6 @@
 {
 	"intro": {
-		"start": "const Azzam = ( name, passion ) =>",
+		"start": "const Karim = ( name, passion ) =>",
 		"end": "Hello, my name is",
 		"speed": 60,
 		"deletionSpeed": 80,
@@ -11,11 +11,11 @@
 	},
 
 	"header": {
-		"name": "Azzam Makki.",
-		"usp": "I design and build impactful solutions."
+		"name": "Karim Makki.",
+		"usp": "I build mobile apps and data-driven solutions."
 	},
 
-	"paragraph": "I am a versatile software developer and educator—constantly evolving through lifelong learning, driven by a passion for creating meaningful digital experiences and empowering others to succeed.",
+	"paragraph": "Mobile Developer (Flutter) and aspiring Data Analyst. Selected for MIT Emerging Talent (2024/25). I build cross-platform apps and explore data science to deliver personalized, useful experiences.",
 
 	"buttons": {
 		"first": {
@@ -25,12 +25,12 @@
 		},
 		"second": {
 			"title": "LinkedIn",
-			"url": "",
+			"url": "https://www.linkedin.com/in/karim-makki-ba129a206/",
 			"leaveSite": "true"
 		},
 		"third": {
-			"title": "Udemy",
-			"url": "",
+			"title": "Certificates",
+			"url": "https://drive.google.com/file/d/1Yo__Amsj-_yhPP89a1vNbyu353mGRV6a/view?usp=sharing",
 			"leaveSite": "true"
 		},
 		"fourth": {

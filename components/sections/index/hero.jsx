@@ -65,30 +65,33 @@ export default function Hero() {
 				</section>
 				<section>
 					<div className={hero.buttonRow}>
-						<button	className={`button ${button.primary}`}
-								onClick={ () => window.location = 'mailto:azzam49coder@gmail.com' } >
-							{content.buttons.first.title}
-						</button>
-						<button className={`button ${button.secondary} leaveSite ${hero.linkedinBtn}`}
-								onClick={ ()=> window.open("https://www.linkedin.com/in/azzam-makki-78ab501a2/", "_blank") } >
-							<Icon icon={["fab", "linkedin"]} style={{ marginRight: '0.5em' }} />
-							{content.buttons.second.title}
-						</button>
-						<button className={`button ${button.secondary} leaveSite ${hero.udemyBtn}`}
-								onClick={ ()=> window.open("https://www.udemy.com/user/azzam-hafiz/", "_blank") } >
-							<Icon icon={["fab", "udemy"]} style={{ marginRight: '0.5em' }} />
-							{content.buttons.third.title}
-						</button>
-						<button className={`button ${button.secondary} leaveSite ${hero.meetingBtn}`}
-								onClick={ ()=> window.open("https://zcal.co/azzam-makki/30min", "_blank") } >
-							<Icon icon={["fas", "calendar-alt"]} style={{ marginRight: '0.5em' }} />
-							{content.buttons.fourth.title}
-						</button>
-						<button className={`button ${button.secondary} leaveSite ${hero.upworkBtn}`}
-								onClick={ ()=> window.open("https://www.upwork.com/freelancers/~0108d94470c3f4fafd?viewMode=1", "_blank") } >
-							<Icon icon={["fab", "upwork"]} style={{ marginRight: '0.5em' }} />
-							Hire Me
-						</button>
+						{ content.buttons.first.url && (
+							<button className={`button ${button.primary}`}
+								onClick={ () => window.location = content.buttons.first.url } >
+								{content.buttons.first.title}
+							</button>
+						)}
+						{ content.buttons.second.url && (
+							<button className={`button ${button.secondary} leaveSite ${hero.linkedinBtn}`}
+								onClick={ ()=> window.open(content.buttons.second.url, "_blank") } >
+								<Icon icon={["fab", "linkedin"]} style={{ marginRight: '0.5em' }} />
+								{content.buttons.second.title}
+							</button>
+						)}
+						{ content.buttons.third.url && (
+							<button className={`button ${button.secondary} leaveSite ${hero.udemyBtn}`}
+								onClick={ ()=> window.open(content.buttons.third.url, "_blank") } >
+								<Icon icon={["fas", "certificate"]} style={{ marginRight: '0.5em' }} />
+								{content.buttons.third.title}
+							</button>
+						)}
+						{ content.buttons.fourth.url && (
+							<button className={`button ${button.secondary} leaveSite ${hero.meetingBtn}`}
+								onClick={ ()=> window.open(content.buttons.fourth.url, "_blank") } >
+								<Icon icon={["fas", "calendar-alt"]} style={{ marginRight: '0.5em' }} />
+								{content.buttons.fourth.title}
+							</button>
+						)}
 					</div>
 				</section>
 			</Container>

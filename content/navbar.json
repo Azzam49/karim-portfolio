@@ -4,12 +4,12 @@
 		"title": "About Me"
 	},
 	{
-		"url": "teaching",
-		"title": "Teaching"
+		"url": "projects",
+		"title": "Projects"
 	},
 	{
-		"url": "my-courses",
-		"title": "Courses"
+		"url": "certificates",
+		"title": "Certificates"
 	},
 	{
 		"url": "career",

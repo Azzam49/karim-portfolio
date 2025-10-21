@@ -30,21 +30,21 @@ export default function Technical() {
 				<SectionTitle
 					elementName="technical"
 					title="Technical"
-					preTitle="Hardskills"
-					subTitle="As a creative technologist, I craft intuitive digital experiences using a diverse set of tools and languages."
+					preTitle="Skills"
+					subTitle="I build cross‑platform apps with Flutter and explore data analysis with Python."
 				/>
 				<section className={`${about.content} ${about.container}`}>
 					<div className={about.copy}>
 						<CopyBlock 
-							title="Polymath foundations"
+							title="How I build"
 							icon={[ 'fat', 'chart-network' ]}
-							copy="With a strong foundation in both design and development, I bring a unique perspective to every project and am constantly learning and evolving to stay up-to-date with the latest industry trends."
+							copy="Pragmatic, user‑first, and data‑informed. I focus on clean UI, robust API integrations, and measurable impact."
 							iconClass={about.icon}
 							containerClass={about.container}
 						/>
 						<BadgesBlock 
-							title="Software I love to work with" 
-							copy="With over 7 years of experience creating digital assets, I have a deep and intuitive understanding of how the interfaces of the best software products in the world are designed. This is just some of the software I have used over that time."
+							title="Software I work with" 
+							copy="Tools that help me ship: editors, testing, and cloud services."
 							list={software}
 							block="software" 
 							fullContainer="fullContainer"
@@ -53,8 +53,8 @@ export default function Technical() {
 							headerIcon={about.icon} 
 						/>
 						<BadgesBlock 
-							title="Technologies I love to build with" 
-							copy="I deeply enjoy solving problems through code. From the front end all the way to the back end and the APIs in-between. No project is too challenging for me."
+							title="Technologies I build with" 
+							copy="Mobile first, with solid web and backend fundamentals."
 							list={tech} 
 							block="tech"
 							fullContainer="fullContainer" 
@@ -74,28 +74,19 @@ export default function Technical() {
 }
 
 const software = [
-	{ key: 'figma', 		name: 'Figma', 				type: 'devicon' },
 	{ key: 'vscode', 		name: 'VSCode', 			type: 'devicon' },
-	{ key: 'mailbox', 		name: 'Postman', 			type: 'fas' },
-	{ key: 'database',		name: 'DBVisualizer', 		type: 'fas' },
-	{ key: 'selenium', 		name: 'Selenium', 			type: 'devicon' },
-	{ key: 'network-wired', name: 'JMeter', 			type: 'fas' },
+	{ key: 'postman', 		name: 'Postman', 			type: 'devicon' },
+	{ key: 'github', 		name: 'GitHub', 			type: 'devicon' },
+	{ key: 'aws', 			name: 'AWS', 				type: 'devicon' },
 	{ key: 'sheet-plastic', name: 'Pandas', 			type: 'fas' },
-	{ key: 'globe', 		name: 'AWS', 				type: 'fas' },
 ]
 
 const tech	= [
-	{ key: 'python', 	name: 'Python', 		type: 'devicon' },
-	{ key: 'django', 	name: 'Django', 		type: 'devicon' },
-	{ key: 'javascript', 	name: 'JavaScript', 		type: 'devicon' },
-	{ key: 'nodejs', 		name: 'NodeJS', 			type: 'devicon' },
+	{ key: 'flutter', 	name: 'Flutter', 			type: 'devicon' },
+	{ key: 'dart', 		name: 'Dart', 				type: 'devicon' },
 	{ key: 'react', 		name: 'React', 				type: 'devicon' },
-	{ key: 'nextjs', 		name: 'NextJS', 			type: 'devicon' },
-	{ key: 'jquery', 		name: 'jQuery', 			type: 'devicon' },
-	{ key: 'html5', 		name: 'HTML5', 				type: 'devicon' },
-	{ key: 'css3', 			name: 'CSS3', 				type: 'devicon' },
-	{ key: 'bootstrap', 	name: 'Bootstrap', 				type: 'devicon' },
-	{ key: 'git', 			name: 'Git', 				type: 'devicon' },
-	{ key: 'mysql', 		name: 'MySQL', 				type: 'devicon' },
-	{ key: 'database', 		name: 'PostgresDB', 			type: 'fas' },
+	{ key: 'nextjs', 		name: 'NextJS', 				type: 'devicon' },
+	{ key: 'python', 	name: 'Python', 			type: 'devicon' },
+	{ key: 'woocommerce', name: 'WooCommerce', 		type: 'devicon' },
+	{ key: 'wordpress', 	name: 'WordPress', 		type: 'devicon' },
 ]

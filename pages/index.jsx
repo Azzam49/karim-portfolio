@@ -6,7 +6,8 @@ import Technical 	from '../components/sections/index/technical'
 import Career 		from '../components/sections/index/career'
 import FeaturedProjects	from '../components/sections/projects/featured'
 import FeaturedAchievements	from '../components/sections/projects/achievements'
-import TeachingCarousel from '../components/sections/index/teaching-carousel'
+import ProjectsGallery from '../components/sections/index/projects-gallery'
+import CertificatesCarousel from '../components/sections/index/certificates'
 
 import Color 		from '../components/utils/page.colors.util'
 
@@ -21,12 +22,12 @@ export default function HomePage() {
 			<Hero />
 			{/* <Looking /> */}
 			<About />
-			<TeachingCarousel />
+			<ProjectsGallery />
 			{/* <FeaturedProjects /> */}
 
 			{/* TODO : work on adding the FeaturedAchievements*/}
 			{/* <FeaturedAchievements /> */}
-			<Courses />
+			<CertificatesCarousel />
 			<Career />
 			<Technical />
 			
