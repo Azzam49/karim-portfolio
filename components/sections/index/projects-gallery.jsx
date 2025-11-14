@@ -155,7 +155,7 @@ export default function ProjectsGallery() {
           elementName="projects"
           title="Projects"
           preTitle="Showcase"
-          subTitle="A selection of real world apps i build."
+          subTitle="A selection of real world apps I built."
         />
         <div className={styles.carouselWrapper}>
           <Slider {...settings}>
