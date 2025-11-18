@@ -35,7 +35,7 @@ export default function About() {
 				/>
 				<section className={about.content}>
 					<div className={about.image}>
-						<img src="/img/karim.jpeg" alt="Karim Makki photo"/>
+						<img src="/img/karim.jpeg" alt="Karim Makie photo"/>
 						{/* <Image src="/img/family-photo.jpg" width={600} height={800}/> */}
 					</div>
 					<div className={about.copy} >

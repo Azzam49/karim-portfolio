@@ -8,7 +8,7 @@ describe('Hero section parts', () => {
 		render(<Hero />)
 		
 		const heading = screen.getByRole('heading', {
-			name: /Karim Makki\./i,
+			name: /Karim Makie\./i,
 		})
 		
 		expect(heading).toBeInTheDocument()
